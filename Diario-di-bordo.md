@@ -16,5 +16,8 @@ Dobbiamo valutare la modalità di salvataggio del contesto, per verificare se l'
 
 Creazione dell'utente, con i dati immessi nella registrazione, e chiamata Volley per fare una richiesta PUT nel database di Mongo ed inserirlo. (backend del server)
 
-Classe di utility per non fare il cast nel findviewbyid, SplashActivity (con controllo se l'utente già è loggato o no) e backend in MongoDB
+Classe di utility per non fare il cast nel findviewbyid, SplashActivity (con controllo se l'utente già è loggato o no) e backend in MongoDB.
+
+Parte relativa alla scelta delle categorie da parte dell'utente, dopo essersi registrati.
+
 
