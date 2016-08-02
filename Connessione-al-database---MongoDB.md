@@ -6,8 +6,5 @@ Digitare su terminale da **annina.cs.unibo.it**:
 
 Poi si esegue il **demone di mongodb** esplicitando la porta predefinita e la cartella dove è presente il database:
 
-    /public/mongodb/bin/mongod --port 25678 --dbpath /public/mongodb-data/
-
-Per avviare mongo dal proprio terminale:
-
-    mongo annina.cs.unibo.it:25678/fourEvent
+    nohup /public/fourevent/mongo.sh &
+    nohup /public/fourevent/fourevent.sh &
