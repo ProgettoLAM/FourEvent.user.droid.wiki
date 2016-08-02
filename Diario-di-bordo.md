@@ -24,4 +24,6 @@ Completato client unico per richieste volley
 
 create icona e layout
 
+###Diagramma casi d'uso
+
 ![casi d'uso iterazione 1](img/it1_uc.jpg)
