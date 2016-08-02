@@ -1,10 +1,9 @@
-##Connettersi a MongoDB
+##Esecuzione server
 
-Digitare su terminale da **annina.cs.unibo.it**:
+Eseguire demone mongodb
 
-    export LC_ALL=C //Per impostare la lingua della macchina
+    /public/fourevent/mongo.sh
 
-Poi si esegue il **demone di mongodb** esplicitando la porta predefinita e la cartella dove è presente il database:
+Eseguire server
 
-    nohup /public/fourevent/mongo.sh &
-    nohup /public/fourevent/fourevent.sh &
+    /public/fourevent/fourevent.sh
