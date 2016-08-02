@@ -18,6 +18,6 @@ Creazione dell'utente, con i dati immessi nella registrazione, e chiamata Volley
 
 Classe di utility per non fare il cast nel findviewbyid, SplashActivity (con controllo se l'utente già è loggato o no) e backend in MongoDB.
 
-Parte relativa alla scelta delle categorie da parte dell'utente, dopo essersi registrati.
+Continuo del backend + gestione del login dell'utente
 
 
