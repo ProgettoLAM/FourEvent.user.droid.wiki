@@ -1,6 +1,6 @@
 -Ogni iterazione ha durata di 5 giorni-
 
-## 29 Luglio, 2 Agosto - Iterazione 1 
+# 29 Luglio, 2 Agosto - Iterazione 1 
 
 Per questa iterazione ci occupiamo del caso d'uso registrazione e login dell'user.
 
