@@ -29,3 +29,8 @@ E' stato istanziato un ProgressDialog per bloccare il thread principale, durante
 ###Diagramma casi d'uso
 
 ![casi d'uso iterazione 1](img/it1_uc.jpg)
+
+# 9 Agosto, 13 Agosto - Iterazione 2
+In questa iterazione Valentina si occuperà della divisione delle categorie che l'utente sceglierà dopo essersi registrato.
+Come prima cosa, si svilupperà il lato grafico, utilizzando un GridLayout ed un metodo di selezione temporaneo delle categorie cliccate. 
+
