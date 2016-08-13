@@ -33,7 +33,9 @@ E' stato istanziato un ProgressDialog per bloccare il thread principale, durante
 # 9 Agosto, 13 Agosto - Iterazione 2
 In questa iterazione Valentina si occuperà della divisione delle categorie che l'utente sceglierà dopo essersi registrato.
 Come prima cosa, si svilupperà il lato grafico, utilizzando un GridLayout ed un metodo di selezione temporaneo delle categorie cliccate.
+
 Si è creato uno steppers per far completare il profilo all'utente. Il primo step tratta dell'inserimento dei dati personali, il secondo della scelta delle categorie ed il terzo della spiegazione dei microcrediti ( per ora lasciato in bianco).
+
 E' stato realizzato un manager per il salvataggio degli stati dei singoli step.
 Alla creazione dell'utente sono stati aggiunti dei campi opzionali nel Builder
 
