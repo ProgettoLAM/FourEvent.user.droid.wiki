@@ -34,8 +34,9 @@ E' stato istanziato un ProgressDialog per bloccare il thread principale, durante
 In questa iterazione Valentina si occuperà della divisione delle categorie che l'utente sceglierà dopo essersi registrato.
 Come prima cosa, si svilupperà il lato grafico, utilizzando un GridLayout ed un metodo di selezione temporaneo delle categorie cliccate.
 
-Si è creato uno steppers per far completare il profilo all'utente. Il primo step tratta dell'inserimento dei dati personali, il secondo della scelta delle categorie ed il terzo della spiegazione dei microcrediti ( per ora lasciato in bianco).
+Si è creato uno steppers per far completare il profilo all'utente.
+- **Primo step**: inserimento dei dati personali (nome, cognome, data di nascita, località e sesso - opzionali) e passaggio dei dati allo step 2.
+- **Secondo step**: scelta delle categorie, salvataggio delle preferenze in una lista associata all'utente e passaggio dei dati allo step 3.
+- **Terzo step**: spiegazione dei microcrediti (per ora lasciato vuoto) e creazione dell'utente completo con dati personali e lista di categorie, con relativa richiesta Volley.
 
-E' stato realizzato un manager per il salvataggio degli stati dei singoli step.
-Alla creazione dell'utente sono stati aggiunti dei campi opzionali nel Builder
-
+E' stato realizzato un manager per il salvataggio dello stato degli steppers -> se l'utente chiude l'app durante il completamento del profilo, alla riapertura sarà reindirizzato al primo step, altrimenti alla MainActivity.
