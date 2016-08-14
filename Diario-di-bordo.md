@@ -7,7 +7,7 @@ Per questa iterazione ci si occupa del caso d'uso registrazione e login dell'ute
 Valentina si occuperà della parte del layout, mentre Gianmarco della parte Java.
 Si crea la classe Utente (con Builder e static chaining), con i seguenti parametri:
 - Email, Password **obbligatori**
-- Nome e cognome **opzionali** (TODO)
+- Nome e cognome **opzionali**
 
 Necessaria la valutazione della modalità di salvataggio dell'utente, per verificare se è loggato o meno, e la creazione dell'utente, con i dati immessi nella registrazione. Chiamata HTTP, tramite libreria **Volley** per fare una richiesta PUT/POST al web service e gestire il database mongodb.
 
@@ -44,5 +44,11 @@ E' stato realizzato un manager per il salvataggio dello stato degli steppers -> 
 # 14 Agosto, 18 Agosto - Iterazione 3
 Nella terza iterazione ci occupiamo di creare la lista di eventi da far visualizzare nella MainActivity, scegliendo di utilizzare una **RecyclerView** con un **CardLayout** e visualizzando su ogni evento un'immagine che lo ritrae, il titolo, la città, la data e orario, la categoria, il prezzo ed un simbolo per aggiungerlo ai preferiti.
 
-Si realizzerà oggi una nuova Activity che rappresenterà i dettagli di un evento, dopo averlo cliccato dalla lista.
+Si realizzerà oggi una nuova Activity che rappresenterà i dettagli di un evento, dopo averlo cliccato dalla Recycler.
 
+Valentina si occuperà del backend:
+- Salvataggio preferiti nelle shared preferences (creazione di un manager)
+- Aggiunta dei campi nella classe Event che rappresentano le info più dettagliate dell'evento (descrizione, num. partecipazioni, immagine)
+- Vedere API Google Maps
+
+Gianmarco si occuperà del layout dei dettagli di un evento.
