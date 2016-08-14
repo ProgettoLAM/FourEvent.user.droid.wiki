@@ -47,8 +47,8 @@ Nella terza iterazione ci occupiamo di creare la lista di eventi da far visualiz
 Si realizzerà oggi una nuova Activity che rappresenterà i dettagli di un evento, dopo averlo cliccato dalla Recycler.
 
 Valentina si occuperà del backend:
-- Salvataggio preferiti nelle shared preferences (creazione di un manager)
-- Aggiunta dei campi nella classe Event che rappresentano le info più dettagliate dell'evento (descrizione, num. partecipazioni, immagine)
-- Vedere API Google Maps
+- Salvataggio preferiti nelle SharedPreferences (creazione di un **FavouriteManager**)
+- Aggiunta dei campi nella classe **Event** che rappresentano le info più dettagliate dell'evento (descrizione, num. partecipazioni, immagine)
+- Vedere **API Google Maps**
 
 Gianmarco si occuperà del layout dei dettagli di un evento.
