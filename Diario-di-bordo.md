@@ -40,3 +40,9 @@ Si è creato uno steppers per far completare il profilo all'utente.
 - **Terzo step**: spiegazione dei microcrediti (per ora lasciato vuoto) e creazione dell'utente completo con dati personali e lista di categorie, con relativa richiesta Volley.
 
 E' stato realizzato un manager per il salvataggio dello stato degli steppers -> se l'utente chiude l'app durante il completamento del profilo, alla riapertura sarà reindirizzato al primo step, altrimenti alla MainActivity.
+
+# 14 Agosto, 18 Agosto - Iterazione 3
+Nella terza iterazione ci occupiamo di creare la lista di eventi da far visualizzare nella MainActivity, scegliendo di utilizzare una **RecyclerView** con un **CardLayout** e visualizzando su ogni evento un'immagine che lo ritrae, il titolo, la città, la data e orario, la categoria, il prezzo ed un simbolo per aggiungerlo ai preferiti.
+
+Si realizzerà oggi una nuova Activity che rappresenterà i dettagli di un evento, dopo averlo cliccato dalla lista.
+
