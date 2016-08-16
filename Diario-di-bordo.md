@@ -56,6 +56,7 @@ Gianmarco si occuperà del layout dei dettagli di un evento ed eliminare gli ant
 Task di oggi:
 - Visualizzazione degli eventi preferiti nel fragment "Preferiti" presente nella Navigation Drawer
 - Prelevare coordinate della propria posizione con il gps
+- Aggiungere dettagli al layout relativo dell'evento
 
 
 
