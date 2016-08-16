@@ -53,7 +53,10 @@ Valentina si occuperà del backend:
 
 Gianmarco si occuperà del layout dei dettagli di un evento ed eliminare gli anti-patterns.
 
-Visualizzazione degli eventi preferiti nel fragment "Preferiti" presente nella Navigation Drawer.
+Task di oggi:
+- Visualizzazione degli eventi preferiti nel fragment "Preferiti" presente nella Navigation Drawer
+- Prelevare coordinate della propria posizione con il gps
+
 
 
 
