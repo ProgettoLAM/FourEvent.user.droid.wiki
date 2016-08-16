@@ -48,7 +48,10 @@ Si realizzerà oggi una nuova Activity che rappresenterà i dettagli di un event
 
 Valentina si occuperà del backend:
 - Salvataggio preferiti nelle SharedPreferences (creazione di un **FavouriteManager**)
-- Aggiunta dei campi nella classe **Event** che rappresentano le info più dettagliate dell'evento (descrizione, num. partecipazioni, immagine)
-- Vedere **API Google Maps**
+- Aggiunta dei campi nella classe **Event** che rappresentano le info più dettagliate dell'evento (descrizione, num. partecipazioni -opzionale-, posti totali -opzionale-, immagine, dataOra inizio, dataOra fine)
+- Implementare **API Google Maps**
 
-Gianmarco si occuperà del layout dei dettagli di un evento.
+Gianmarco si occuperà del layout dei dettagli di un evento ed eliminare gli anti-patterns.
+
+
+
