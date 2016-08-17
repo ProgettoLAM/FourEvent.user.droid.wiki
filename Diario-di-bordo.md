@@ -58,6 +58,8 @@ Task di oggi:
 - Prelevare coordinate della propria posizione con il gps
 - Aggiungere dettagli al layout relativo dell'evento
 
+Realizzazione del fragment Profilo, con l'implementazione del cambio della password.
+Raffinamento del sistema di Google Maps + localizzazione GPS
 
 
 
