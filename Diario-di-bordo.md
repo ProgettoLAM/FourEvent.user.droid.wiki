@@ -61,5 +61,13 @@ Task di oggi:
 Realizzazione del fragment Profilo, con l'implementazione del cambio della password.
 Raffinamento del sistema di Google Maps + localizzazione GPS
 
+Aggiunta del fragment profilo + modifica della password
+
+# 19 Agosto, 23 Agosto - Iterazione 4
+
+In questa iterazione modificheremo lo SlidingTab in una Bottom Bar.
+
+Inizieremo la creazione della seconda app, dal lato Customer.
+
 
 
