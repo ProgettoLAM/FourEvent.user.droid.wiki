@@ -67,7 +67,11 @@ Aggiunta del fragment profilo + modifica della password
 
 In questa iterazione modificheremo lo SlidingTab in una Bottom Bar.
 
-Inizieremo la creazione della seconda app, dal lato Customer.
-
+Ci occuperemo di completare le ultime task di questa prima app:
+- Logout
+- Risolvere i TODO (vedi issues)
+- Filtri (popolari e vicini) e quelli generali [da fare dopo la seconda app]
+- Aggiungere partecipazioni nella navigation view [ut supra]7
+- Fab nel dettaglio eventi con varie opzioni (partecipa/acquista biglietto, condividi, scrivi commento)
 
 
