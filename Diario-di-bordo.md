@@ -65,8 +65,6 @@ Aggiunta del fragment profilo + modifica della password
 
 # 19 Agosto, 23 Agosto - Iterazione 4
 
-In questa iterazione modificheremo lo SlidingTab in una Bottom Bar.
-
 Ci occuperemo di completare le ultime task di questa prima app:
 - Logout
 - Risolvere i TODO (vedi issues)
