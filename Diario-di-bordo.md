@@ -74,4 +74,7 @@ Ci occuperemo di completare le ultime task di questa prima app:
 
 Si è scelto di non inserire la possibilità di aggiungere un commento nel fab, ma di inserirlo e visualizzarlo direttamente nel dettaglio di un evento.
 
+Si creano i due layout relativi al portafoglio e all'acquisto dei tickets.
+Per il primo si utilizza un plugin per la timeline sugli ultimi acquisti, per il secondo si introdurrà poi la tecnologia NFC tag, una volta acquistato il biglietto.
+
 
