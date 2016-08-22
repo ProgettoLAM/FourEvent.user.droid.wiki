@@ -77,4 +77,6 @@ Si è scelto di non inserire la possibilità di aggiungere un commento nel fab, 
 Si creano i due layout relativi al portafoglio e all'acquisto dei tickets.
 Per il primo si utilizza un plugin per la timeline sugli ultimi acquisti, per il secondo si introdurrà poi la tecnologia NFC tag, una volta acquistato il biglietto.
 
+Ultime modifiche e si passa alla seconda app dei planners.
+
 
